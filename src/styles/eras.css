@@ -1,0 +1,164 @@
+/* ═══════════════ Per-era looks. Libraries (98.css/XP.css/7.css) handle window chrome where noted. ═══════════════ */
+
+/* Original pixel cursors (drawn for this project) */
+:root {
+  --cursor-arrow-90s: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='22' shape-rendering='crispEdges'%3E%3Cpath d='M1 1v16l4-4 3 7 3-1-3-7h6z' fill='%23fff' stroke='%23000'/%3E%3C/svg%3E") 1 1, default;
+  --cursor-hourglass: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='22' shape-rendering='crispEdges'%3E%3Cpath d='M2 1h12v2h-1v4l-3 4 3 4v4h1v2H2v-2h1v-4l3-4-3-4V3H2z' fill='%23fff' stroke='%23000'/%3E%3Cpath d='M5 4h6v2l-3 3-3-3zM5 18l3-4 3 4z' fill='%23000'/%3E%3C/svg%3E") 8 11, wait;
+  --cursor-block: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='20'%3E%3Crect width='12' height='20' fill='%2333ff66' fill-opacity='.85'/%3E%3C/svg%3E") 0 0, text;
+}
+
+/* ─────────── 1991–93 Text Web: NeXT/terminal, 2-bit greyscale ─────────── */
+[data-era="text"] {
+  --desk: #2d2d2d; --icon-ink: #33ff66; --icon-shadow: 0 0 6px rgba(51,255,102,.6); --select-bg: #33ff66;
+  --dial-bg: #0a0a0a; --dial-ink: #33ff66; --taskbar-bg: #1a1a1a; --accent: #33ff66; --reveal-bg: rgba(0,0,0,.92); --reveal-edge: #33ff66;
+  --cursor-busy: var(--cursor-block);
+}
+[data-era="text"] .app { font: 18px/1.2 VT323, ui-monospace, monospace; color: #33ff66; cursor: var(--cursor-block); }
+[data-era="text"] .desktop-bg { background: repeating-linear-gradient(0deg, rgba(0,0,0,.25) 0 1px, transparent 1px 3px), radial-gradient(ellipse at center, #3a3a3a, #111); }
+[data-era="text"] .window { background: #111; border: 2px solid #33ff66; box-shadow: 0 0 18px rgba(51,255,102,.25); }
+[data-era="text"] .title-bar { display: flex; align-items: center; justify-content: space-between; background: #000; color: #33ff66; padding: 2px 6px; border-bottom: 2px solid #33ff66; }
+[data-era="text"] .title-bar-text { font-size: 18px; }
+[data-era="text"] .title-bar-controls button { all: unset; width: 16px; height: 16px; border: 1px solid #33ff66; margin-left: 4px; cursor: pointer; }
+[data-era="text"] .title-bar-controls button[aria-label="Close"]::after { content: "×"; display: block; text-align: center; line-height: 14px; }
+[data-era="text"] .window-body { padding: 8px; color: #33ff66; }
+[data-era="text"] button, [data-era="text"] input, [data-era="text"] select { font: inherit; background: #000; color: #33ff66; border: 1px solid #33ff66; padding: 1px 8px; }
+[data-era="text"] .status-bar { border-top: 2px solid #33ff66; }
+[data-era="text"] .status-bar-field { padding: 2px 6px; font-size: 16px; }
+[data-era="text"] .facts-body { font-size: 17px; line-height: 1.15; }
+[data-era="text"] .fact-src, [data-era="text"] .stats a { font-size: 14px; }
+[data-era="text"] .boot-meta { color: #33ff66; }
+[data-era="text"] .icon-label { font-size: 16px; }
+[data-era="text"] .site-footer { background: #000; }
+[data-era="text"] .dial-now strong { font-family: VT323, monospace; font-size: 42px; text-shadow: 0 0 8px #33ff66; }
+[data-era="text"] .viewport { background: #fff; }
+
+/* ─────────── 1994–97 Homestead: Win 3.1/95 (98.css with 95 tweaks), 8-bit colour, starfield ─────────── */
+[data-era="homestead"] {
+  --desk: #008080; --icon-ink: #fff; --select-bg: #000080; --dial-bg: #c0c0c0; --taskbar-bg: #c0c0c0; --accent: #000080;
+  --cursor-busy: var(--cursor-hourglass);
+}
+[data-era="homestead"] .app { cursor: var(--cursor-arrow-90s); font-family: "Pixelated MS Sans Serif", Arial, sans-serif; }
+[data-era="homestead"] .desktop-bg {
+  background:
+    radial-gradient(1px 1px at 10% 20%, #fff, transparent), radial-gradient(1px 1px at 30% 70%, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 55% 35%, #ff0, transparent), radial-gradient(1px 1px at 80% 15%, #fff, transparent),
+    radial-gradient(1px 1px at 70% 85%, #fff, transparent), radial-gradient(1.5px 1.5px at 90% 55%, #0ff, transparent),
+    radial-gradient(1px 1px at 20% 90%, #fff, transparent), radial-gradient(1px 1px at 45% 60%, #f0f, transparent),
+    #000010;
+  background-size: 200px 200px;
+  animation: stars 60s linear infinite;
+}
+@keyframes stars { to { background-position: 0 200px; } }
+[data-era="homestead"] .title-bar { background: #000080; } /* Win95: solid title bar, no gradient */
+[data-era="homestead"] .icon-label { background: transparent; }
+[data-era="homestead"] .stage-empty { font-family: "Comic Sans MS", cursive; color: #ff0; }
+
+/* Under construction banner — drawn in CSS, made for this project */
+[data-era="homestead"] .facts-body::before {
+  content: "UNDER CONSTRUCTION"; display: block; text-align: center; font: bold 11px/22px Arial, sans-serif; letter-spacing: .1em; color: #000; margin: -2px 0 8px;
+  background: repeating-linear-gradient(-45deg, #ffd800 0 10px, #000 10px 20px); text-shadow: 0 0 2px #ffd800, 0 0 2px #ffd800, 0 0 3px #ffd800;
+  animation: blink-bg 1s steps(2) infinite;
+}
+@keyframes blink-bg { 50% { filter: brightness(1.3); } }
+[data-era="homestead"] .facts-body::after {
+  content: "You are visitor #" attr(data-hits); display: block; margin-top: 8px; text-align: center; font: 12px "Courier New", monospace; color: #0f0; background: #000; padding: 3px; border: 2px inset #808080;
+}
+
+/* ─────────── 1998–2001 56k: Windows 98-style via 98.css, 16-bit colour ─────────── */
+[data-era="56k"] { --desk: #008080; --icon-ink: #fff; --dial-bg: #c0c0c0; --taskbar-bg: #c0c0c0; --accent: #000080; --cursor-busy: var(--cursor-hourglass); }
+[data-era="56k"] .app { cursor: var(--cursor-arrow-90s); font-family: "Pixelated MS Sans Serif", Arial, sans-serif; }
+[data-era="56k"] .desktop-bg { background: #008080; }
+[data-era="56k"] .icon-label { background: transparent; }
+[data-era="homestead"] .taskbar, [data-era="56k"] .taskbar { border-top: 2px solid #fff; box-shadow: inset 0 1px #dfdfdf; }
+[data-era="homestead"] .taskbar button, [data-era="56k"] .taskbar button { min-width: 0; padding: 0 8px; }
+[data-era="homestead"] .clock, [data-era="56k"] .clock { box-shadow: inset -1px -1px #fff, inset 1px 1px #808080; height: 24px; line-height: 24px; }
+[data-era="homestead"] .bottom-dock, [data-era="56k"] .bottom-dock { border-top: 2px solid #fff; font-family: "Pixelated MS Sans Serif", Arial, sans-serif; }
+[data-era="homestead"] .window, [data-era="56k"] .window { box-shadow: inset -1px -1px #0a0a0a, inset 1px 1px #dfdfdf, inset -2px -2px #808080, inset 2px 2px #fff, 4px 4px 0 rgba(0,0,0,.35); }
+
+/* ─────────── 2002–2007 Web 2.0: Windows XP-style via XP.css ─────────── */
+[data-era="web2"] {
+  --desk: #3a6ea5; --icon-ink: #fff; --icon-shadow: 1px 1px 2px #000; --select-bg: #316ac5; --dial-bg: linear-gradient(#3168d5, #1c50c8 50%, #1941a5);
+  --dial-ink: #fff; --taskbar-bg: linear-gradient(#3168d5, #2a5ccf 10%, #1941a5); --accent: #2ab72a; --reveal-bg: rgba(236,233,216,.9);
+}
+[data-era="web2"] .app { font-family: Tahoma, Verdana, sans-serif; }
+[data-era="web2"] .desktop-bg { background: linear-gradient(180deg, #4f8ef0 0%, #9cc9f5 45%, #b5d88a 62%, #4c9a2a 80%, #2e7d1a 100%); }
+[data-era="web2"] .desktop-bg::after { content: ""; position: absolute; left: -10%; right: -10%; top: 52%; height: 60%; border-radius: 50% 50% 0 0 / 30% 30% 0 0; background: linear-gradient(#78c04a, #3f8f22); }
+[data-era="web2"] .start { background: linear-gradient(#3c9f3c, #2f8a2f 50%, #237023) !important; color: #fff; font-style: italic; border-radius: 0 10px 10px 0 !important; padding: 0 16px 0 10px !important; border: none !important; font-size: 15px; text-shadow: 1px 1px #1a4f1a; }
+[data-era="web2"] .tray { background: linear-gradient(#0c9aee, #0f7fd6); padding: 0 6px; height: 100%; border-left: 1px solid #10409c; color: #fff; }
+[data-era="web2"] .browser-body, [data-era="web2"] .facts-body { background: #ece9d8; }
+[data-era="web2"] .status-bar { background: #ece9d8; }
+[data-era="web2"] .pin { font-family: Tahoma, sans-serif; }
+[data-era="web2"] .facts-body .fact-type { background: #ff6600; color: #fff; border: 0; border-radius: 3px; opacity: 1; }
+[data-era="web2"] .facts .title-bar-text::after { content: " BETA"; font-size: 9px; vertical-align: super; color: #ffde00; }
+[data-era="web2"] .site-footer { background: rgba(0,0,0,.2); }
+
+/* ─────────── 2008–2012 Aero & Apps: Windows 7-style via 7.css ─────────── */
+[data-era="aero"] {
+  --desk: #1b5aa6; --icon-ink: #fff; --icon-shadow: 0 1px 3px #000; --select-bg: rgba(120,180,255,.45);
+  --dial-bg: linear-gradient(rgba(30,60,100,.85), rgba(10,25,50,.95)); --dial-ink: #fff; --taskbar-bg: linear-gradient(rgba(30,60,100,.7), rgba(10,25,50,.85)); --accent: #2bd14c;
+  --reveal-bg: rgba(240,246,255,.85);
+}
+[data-era="aero"] .app { font-family: "Segoe UI", "Noto Sans", sans-serif; }
+[data-era="aero"] .desktop-bg { background: radial-gradient(ellipse at 30% 40%, #3aa0ff 0%, transparent 45%), radial-gradient(ellipse at 75% 70%, #1ee0c8 0%, transparent 40%), linear-gradient(160deg, #0b3a7a, #0a5fb4 55%, #0a2a5a); }
+[data-era="aero"] .start { width: 40px; height: 30px !important; border-radius: 50% !important; padding: 0 !important; justify-content: center; font-size: 0; background: radial-gradient(circle at 50% 35%, #8fd0ff, #1b6bc0 60%, #0a3a7a) !important; border: 1px solid rgba(255,255,255,.5) !important; box-shadow: 0 0 10px rgba(120,200,255,.7); }
+[data-era="aero"] .start .start-logo { width: 16px; height: 16px; }
+[data-era="aero"] .taskbar { backdrop-filter: blur(8px); color: #fff; }
+[data-era="aero"] .taskbar .clock { color: #fff; }
+[data-era="aero"] .window-body.facts-body { margin: 0; }
+[data-era="aero"] .browser-toolbar { background: rgba(255,255,255,.4); }
+[data-era="aero"] .site-footer { background: rgba(0,0,0,.25); }
+
+/* ─────────── 2013–2019 Flat & Feeds (plain CSS) ─────────── */
+[data-era="flat"] {
+  --desk: #ecf0f1; --icon-ink: #2c3e50; --select-bg: #ff5a5f; --select-filter: none; --dial-bg: #fff; --dial-ink: #2c3e50; --taskbar-bg: #2c3e50; --accent: #ff5a5f;
+  --reveal-bg: rgba(255,255,255,.88); --reveal-edge: #ff5a5f;
+}
+[data-era="flat"] .app { font-family: Inter, "Helvetica Neue", Roboto, sans-serif; color: #2c3e50; }
+[data-era="flat"] .desktop-bg { background: linear-gradient(135deg, #f9d423 0%, #ff4e50 100%); opacity: .18; }
+[data-era="flat"] .desktop { background: #fafafa; }
+[data-era="flat"] .window { background: #fff; border-radius: 4px; box-shadow: 0 2px 4px rgba(0,0,0,.08), 0 8px 24px rgba(0,0,0,.08); overflow: hidden; }
+[data-era="flat"] .title-bar { display: flex; align-items: center; justify-content: space-between; height: 36px; padding: 0 12px; background: #ff5a5f; color: #fff; font-weight: 600; font-size: 13px; }
+[data-era="flat"] .title-bar-controls button { all: unset; cursor: pointer; width: 22px; height: 22px; text-align: center; line-height: 22px; border-radius: 3px; }
+[data-era="flat"] .title-bar-controls button:hover { background: rgba(255,255,255,.2); }
+[data-era="flat"] .title-bar-controls button[aria-label="Close"]::after { content: "✕"; }
+[data-era="flat"] .title-bar-controls button[aria-label="Maximize"]::after { content: "□"; }
+[data-era="flat"] .window-body { padding: 12px; }
+[data-era="flat"] .browser-toolbar { padding: 8px 12px; border-bottom: 1px solid #eee; }
+[data-era="flat"] button, [data-era="flat"] input, [data-era="flat"] select { font: 13px Inter, sans-serif; border: 0; border-radius: 3px; padding: 6px 10px; background: #ecf0f1; color: #2c3e50; }
+[data-era="flat"] .idcard-btn, [data-era="flat"] .idcard-actions button { background: #ff5a5f; color: #fff; font-weight: 600; }
+[data-era="flat"] .status-bar { border-top: 1px solid #eee; font-size: 12px; color: #7f8c8d; }
+[data-era="flat"] .status-bar-field { padding: 4px 10px; }
+[data-era="flat"] .taskbar { color: #fff; }
+[data-era="flat"] .taskbar button { background: transparent; color: #fff; padding: 0 10px; }
+[data-era="flat"] .taskbar button.on, [data-era="flat"] .taskbar button:hover { background: rgba(255,255,255,.12); }
+[data-era="flat"] .facts-list .fact { padding: 8px; background: #fafafa; border-left: 3px solid #ff5a5f; }
+[data-era="flat"] .fact-type { border: 0; background: #2c3e50; color: #fff; border-radius: 2px; opacity: 1; }
+[data-era="flat"] .bottom-dock { border-top: 1px solid #e5e5e5; box-shadow: 0 -2px 10px rgba(0,0,0,.05); }
+
+/* ─────────── 2020–2026 Now (plain CSS, dark) ─────────── */
+[data-era="now"] {
+  --desk: #0b0b10; --icon-ink: #e5e7eb; --select-bg: #8b5cf6; --select-filter: none; --dial-bg: rgba(15,15,22,.92); --dial-ink: #e5e7eb; --taskbar-bg: rgba(20,20,30,.6); --accent: #8b5cf6;
+  --reveal-bg: rgba(15,15,22,.6); --reveal-edge: #8b5cf6;
+}
+[data-era="now"] .app { font-family: Inter, system-ui, sans-serif; color: #e5e7eb; }
+[data-era="now"] .desktop-bg { background: radial-gradient(circle at 20% 20%, rgba(139,92,246,.35), transparent 40%), radial-gradient(circle at 80% 70%, rgba(34,211,238,.25), transparent 40%), #0b0b10; }
+[data-era="now"] .window { background: rgba(24,24,32,.75); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,.08); border-radius: 14px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,.5); }
+[data-era="now"] .title-bar { display: flex; align-items: center; justify-content: space-between; flex-direction: row-reverse; height: 38px; padding: 0 12px; font-size: 13px; color: #a1a1aa; }
+[data-era="now"] .title-bar-controls { display: flex; gap: 8px; }
+[data-era="now"] .title-bar-controls button { all: unset; cursor: pointer; width: 12px; height: 12px; border-radius: 50%; background: #3f3f46; }
+[data-era="now"] .title-bar-controls button[aria-label="Close"] { background: #ef4444; }
+[data-era="now"] .title-bar-controls button[aria-label="Maximize"] { background: #22c55e; }
+[data-era="now"] .window-body { padding: 12px; }
+[data-era="now"] .browser-toolbar { padding: 6px 12px 10px; }
+[data-era="now"] .addr { border-radius: 999px; text-align: center; }
+[data-era="now"] .viewport { border-radius: 0 0 0 0; }
+[data-era="now"] button, [data-era="now"] input, [data-era="now"] select { font: 13px Inter, sans-serif; border: 1px solid rgba(255,255,255,.1); border-radius: 8px; padding: 6px 10px; background: rgba(255,255,255,.06); color: #e5e7eb; }
+[data-era="now"] .idcard-btn { background: linear-gradient(135deg, #8b5cf6, #22d3ee); border: 0; color: #fff; font-weight: 600; }
+[data-era="now"] .status-bar { font-size: 12px; color: #a1a1aa; }
+[data-era="now"] .status-bar-field { padding: 4px 12px; }
+[data-era="now"] .taskbar { margin: 0 auto 6px; width: max-content; max-width: calc(100% - 16px); border-radius: 16px; backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,.08); padding: 3px 8px; }
+[data-era="now"] .taskbar button { background: transparent; border: 0; }
+[data-era="now"] .fact-type { border-radius: 999px; padding: 0 8px; background: rgba(139,92,246,.25); border: 0; color: #c4b5fd; opacity: 1; }
+[data-era="now"] .pin { background: #fef3c7; }
+[data-era="now"] a { color: #c4b5fd; }
+[data-era="now"] .site-footer { background: rgba(255,255,255,.03); }

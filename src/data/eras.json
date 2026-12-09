@@ -1,0 +1,783 @@
+{
+ "eras": [
+  {
+   "id": "text",
+   "name": "Text Web",
+   "from": 1991,
+   "to": 1993,
+   "desktop": "NeXT / terminal",
+   "blurb": "Hypertext on a black screen. A handful of servers, mostly at universities and labs."
+  },
+  {
+   "id": "homestead",
+   "name": "Homestead",
+   "from": 1994,
+   "to": 1997,
+   "desktop": "Windows 3.1 / 95-style",
+   "blurb": "Everybody gets a homepage: starfields, hit counters, “under construction”."
+  },
+  {
+   "id": "56k",
+   "name": "56k",
+   "from": 1998,
+   "to": 2001,
+   "desktop": "Windows 98-style (98.css)",
+   "blurb": "The modem screams, the dot-com boom booms, and you get off the phone line."
+  },
+  {
+   "id": "web2",
+   "name": "Web 2.0",
+   "from": 2002,
+   "to": 2007,
+   "desktop": "Windows XP-style (XP.css)",
+   "blurb": "Glossy buttons, beta badges, Top 8s. Broadband makes video possible."
+  },
+  {
+   "id": "aero",
+   "name": "Aero & Apps",
+   "from": 2008,
+   "to": 2012,
+   "desktop": "Windows 7-style (7.css)",
+   "blurb": "Glass windows, smartphones, the app store, and a strange new money called Bitcoin."
+  },
+  {
+   "id": "flat",
+   "name": "Flat & Feeds",
+   "from": 2013,
+   "to": 2019,
+   "desktop": "Flat design",
+   "blurb": "Six-second loops, stories that vanish, and infinite feeds."
+  },
+  {
+   "id": "now",
+   "name": "Now",
+   "from": 2020,
+   "to": 2026,
+   "desktop": "Modern",
+   "blurb": "Everything online at once: video calls, NFTs, AI chat — and on-chain bounties."
+  }
+ ],
+ "speeds": [
+  {
+   "from": 1991,
+   "to": 1991,
+   "kbps": 9.6,
+   "label": "9.6k modem (V.32)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Modem"
+  },
+  {
+   "from": 1992,
+   "to": 1993,
+   "kbps": 14.4,
+   "label": "14.4k modem (V.32bis)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Modem"
+  },
+  {
+   "from": 1994,
+   "to": 1995,
+   "kbps": 28.8,
+   "label": "28.8k modem (V.34)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Modem"
+  },
+  {
+   "from": 1996,
+   "to": 1997,
+   "kbps": 33.6,
+   "label": "33.6k modem (V.34+)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Modem"
+  },
+  {
+   "from": 1998,
+   "to": 2001,
+   "kbps": 56,
+   "label": "56k modem (V.90)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/V.90"
+  },
+  {
+   "from": 2002,
+   "to": 2004,
+   "kbps": 768,
+   "label": "DSL 768k",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Asymmetric_digital_subscriber_line"
+  },
+  {
+   "from": 2005,
+   "to": 2007,
+   "kbps": 3000,
+   "label": "DSL 3 Mbps",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Asymmetric_digital_subscriber_line"
+  },
+  {
+   "from": 2008,
+   "to": 2010,
+   "kbps": 6000,
+   "label": "Cable 6 Mbps",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Cable_Internet_access"
+  },
+  {
+   "from": 2011,
+   "to": 2012,
+   "kbps": 15000,
+   "label": "Cable 15 Mbps",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Cable_Internet_access"
+  },
+  {
+   "from": 2013,
+   "to": 2016,
+   "kbps": 25000,
+   "label": "Broadband 25 Mbps / 4G",
+   "sourceUrl": "https://en.wikipedia.org/wiki/4G"
+  },
+  {
+   "from": 2017,
+   "to": 2019,
+   "kbps": 100000,
+   "label": "Broadband 100 Mbps",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Internet_access"
+  },
+  {
+   "from": 2020,
+   "to": 2026,
+   "kbps": 500000,
+   "label": "Fiber / 5G",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Fiber-to-the-home"
+  }
+ ],
+ "pageWeight": [
+  {
+   "from": 1991,
+   "to": 1993,
+   "kb": 6,
+   "estimate": true,
+   "sourceUrl": "https://en.wikipedia.org/wiki/Web_page"
+  },
+  {
+   "from": 1994,
+   "to": 1997,
+   "kb": 40,
+   "estimate": true,
+   "sourceUrl": "https://en.wikipedia.org/wiki/Web_page"
+  },
+  {
+   "from": 1998,
+   "to": 2001,
+   "kb": 90,
+   "estimate": true,
+   "sourceUrl": "https://en.wikipedia.org/wiki/Web_page"
+  },
+  {
+   "from": 2002,
+   "to": 2007,
+   "kb": 250,
+   "estimate": true,
+   "sourceUrl": "https://en.wikipedia.org/wiki/Web_page"
+  },
+  {
+   "from": 2008,
+   "to": 2012,
+   "kb": 800,
+   "estimate": false,
+   "sourceUrl": "https://httparchive.org/reports/page-weight"
+  },
+  {
+   "from": 2013,
+   "to": 2019,
+   "kb": 1900,
+   "estimate": false,
+   "sourceUrl": "https://httparchive.org/reports/page-weight"
+  },
+  {
+   "from": 2020,
+   "to": 2026,
+   "kb": 2300,
+   "estimate": false,
+   "sourceUrl": "https://httparchive.org/reports/page-weight"
+  }
+ ],
+ "browsers": [
+  {
+   "from": 1991,
+   "to": 1991,
+   "name": "WorldWideWeb (NeXT)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/WorldWideWeb"
+  },
+  {
+   "from": 1992,
+   "to": 1992,
+   "name": "Line Mode Browser / ViolaWWW",
+   "sourceUrl": "https://en.wikipedia.org/wiki/ViolaWWW"
+  },
+  {
+   "from": 1993,
+   "to": 1994,
+   "name": "NCSA Mosaic",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mosaic_(web_browser)"
+  },
+  {
+   "from": 1995,
+   "to": 1997,
+   "name": "Netscape Navigator",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Netscape_Navigator"
+  },
+  {
+   "from": 1998,
+   "to": 2004,
+   "name": "Internet Explorer",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Internet_Explorer"
+  },
+  {
+   "from": 2005,
+   "to": 2008,
+   "name": "Firefox",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Firefox"
+  },
+  {
+   "from": 2009,
+   "to": 2026,
+   "name": "Google Chrome",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Google_Chrome"
+  }
+ ],
+ "facts": [
+  {
+   "year": 1991,
+   "type": "milestone",
+   "text": "Tim Berners-Lee puts the first website online at CERN (info.cern.ch).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/World_Wide_Web"
+  },
+  {
+   "year": 1991,
+   "type": "milestone",
+   "text": "Gopher launches at the University of Minnesota — a rival to the web.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Gopher_(protocol)"
+  },
+  {
+   "year": 1991,
+   "type": "meme",
+   "text": "The Trojan Room coffee pot at Cambridge gets a camera (it joins the web in 1993).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot"
+  },
+  {
+   "year": 1992,
+   "type": "meme",
+   "text": "Les Horribles Cernettes become the first photo posted on the web.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Les_Horribles_Cernettes"
+  },
+  {
+   "year": 1992,
+   "type": "browser",
+   "text": "ViolaWWW, one of the first graphical browsers, ships for Unix.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/ViolaWWW"
+  },
+  {
+   "year": 1993,
+   "type": "browser",
+   "text": "NCSA Mosaic 1.0 puts images inline with text. The web goes mainstream.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mosaic_(web_browser)"
+  },
+  {
+   "year": 1993,
+   "type": "milestone",
+   "text": "CERN puts the World Wide Web software in the public domain (30 April).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/History_of_the_World_Wide_Web"
+  },
+  {
+   "year": 1993,
+   "type": "meme",
+   "text": "“On the Internet, nobody knows you’re a dog.” (The New Yorker cartoon)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/On_the_Internet,_nobody_knows_you%27re_a_dog"
+  },
+  {
+   "year": 1994,
+   "type": "milestone",
+   "text": "Jerry Yang and David Filo start “Jerry and David’s Guide to the World Wide Web” — soon Yahoo!",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Yahoo"
+  },
+  {
+   "year": 1994,
+   "type": "milestone",
+   "text": "GeoCities (then Beverly Hills Internet) begins handing out free homepages.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/GeoCities"
+  },
+  {
+   "year": 1994,
+   "type": "browser",
+   "text": "Netscape Navigator 1.0 is released in December.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Netscape_Navigator"
+  },
+  {
+   "year": 1994,
+   "type": "meme",
+   "text": "The “Green Card” Usenet spam — the first big commercial spam.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Laurence_Canter_and_Martha_Siegel"
+  },
+  {
+   "year": 1995,
+   "type": "milestone",
+   "text": "Amazon sells its first book; eBay starts as AuctionWeb.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/EBay"
+  },
+  {
+   "year": 1995,
+   "type": "milestone",
+   "text": "JavaScript is written in 10 days at Netscape.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/JavaScript"
+  },
+  {
+   "year": 1995,
+   "type": "browser",
+   "text": "Internet Explorer 1.0 ships with the Windows 95 Plus! pack.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Internet_Explorer_1"
+  },
+  {
+   "year": 1996,
+   "type": "meme",
+   "text": "The Dancing Baby starts spreading as a 3D GIF.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Dancing_baby"
+  },
+  {
+   "year": 1996,
+   "type": "milestone",
+   "text": "The Internet Archive is founded and starts crawling the web.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Internet_Archive"
+  },
+  {
+   "year": 1996,
+   "type": "milestone",
+   "text": "Hotmail launches free web email; ICQ launches instant messaging.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/ICQ"
+  },
+  {
+   "year": 1996,
+   "type": "meme",
+   "text": "The Space Jam website goes live — and is still online decades later.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Space_Jam"
+  },
+  {
+   "year": 1997,
+   "type": "milestone",
+   "text": "Deep Blue beats Garry Kasparov at chess.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Deep_Blue_versus_Garry_Kasparov"
+  },
+  {
+   "year": 1997,
+   "type": "milestone",
+   "text": "AOL Instant Messenger (AIM) launches. Away messages begin.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/AIM_(software)"
+  },
+  {
+   "year": 1997,
+   "type": "meme",
+   "text": "Webrings link fan sites together, one “next” button at a time.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Webring"
+  },
+  {
+   "year": 1998,
+   "type": "milestone",
+   "text": "Google is incorporated in a Menlo Park garage.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+   "year": 1998,
+   "type": "meme",
+   "text": "The Hampster Dance page loops a sped-up song next to rows of hamster GIFs.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hampster_Dance"
+  },
+  {
+   "year": 1998,
+   "type": "milestone",
+   "text": "56k modems are standardized as V.90.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/V.90"
+  },
+  {
+   "year": 1999,
+   "type": "milestone",
+   "text": "Napster launches and the music industry panics.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Napster"
+  },
+  {
+   "year": 1999,
+   "type": "meme",
+   "text": "Mahir Çağrı’s homepage: “I KISS YOU!”",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mahir_%C3%87a%C4%9Fr%C4%B1"
+  },
+  {
+   "year": 1999,
+   "type": "milestone",
+   "text": "Y2K panic peaks as the year 2000 approaches.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Year_2000_problem"
+  },
+  {
+   "year": 2000,
+   "type": "milestone",
+   "text": "The dot-com bubble bursts; the NASDAQ peaks on 10 March.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Dot-com_bubble"
+  },
+  {
+   "year": 2000,
+   "type": "meme",
+   "text": "Zombo.com welcomes you. Anything is possible.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Zombo.com"
+  },
+  {
+   "year": 2001,
+   "type": "meme",
+   "text": "“All your base are belong to us.”",
+   "sourceUrl": "https://en.wikipedia.org/wiki/All_your_base_are_belong_to_us"
+  },
+  {
+   "year": 2001,
+   "type": "milestone",
+   "text": "Wikipedia launches on 15 January.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Wikipedia"
+  },
+  {
+   "year": 2002,
+   "type": "milestone",
+   "text": "Friendster pioneers the social network.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Friendster"
+  },
+  {
+   "year": 2002,
+   "type": "browser",
+   "text": "Phoenix 0.1 — later renamed Firefox — is released.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Firefox"
+  },
+  {
+   "year": 2003,
+   "type": "milestone",
+   "text": "MySpace launches. Choose your Top 8 carefully.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Myspace"
+  },
+  {
+   "year": 2003,
+   "type": "meme",
+   "text": "Star Wars Kid becomes one of the first viral videos.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Star_Wars_Kid"
+  },
+  {
+   "year": 2003,
+   "type": "milestone",
+   "text": "Skype makes free internet calls normal.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Skype"
+  },
+  {
+   "year": 2004,
+   "type": "milestone",
+   "text": "TheFacebook launches at Harvard; Gmail launches with 1 GB on April 1.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Facebook"
+  },
+  {
+   "year": 2004,
+   "type": "meme",
+   "text": "Numa Numa: a webcam lip-sync goes global.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Numa_Numa_(video)"
+  },
+  {
+   "year": 2005,
+   "type": "milestone",
+   "text": "YouTube launches; the first video is “Me at the zoo”.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Me_at_the_zoo"
+  },
+  {
+   "year": 2005,
+   "type": "milestone",
+   "text": "Reddit is founded.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Reddit"
+  },
+  {
+   "year": 2006,
+   "type": "milestone",
+   "text": "Twitter (twttr) launches. TIME’s Person of the Year is “You”.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Twitter"
+  },
+  {
+   "year": 2006,
+   "type": "meme",
+   "text": "“Evolution of Dance” is YouTube’s most-viewed video.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Evolution_of_Dance"
+  },
+  {
+   "year": 2007,
+   "type": "milestone",
+   "text": "The iPhone is announced.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
+  },
+  {
+   "year": 2007,
+   "type": "meme",
+   "text": "Rickrolling and LOLcats (“I Can Has Cheezburger?”).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Rickrolling"
+  },
+  {
+   "year": 2007,
+   "type": "meme",
+   "text": "“Charlie Bit My Finger.”",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Charlie_Bit_My_Finger"
+  },
+  {
+   "year": 2008,
+   "type": "crypto",
+   "text": "Satoshi Nakamoto publishes the Bitcoin whitepaper (31 October).",
+   "sourceUrl": "https://bitcoin.org/bitcoin.pdf"
+  },
+  {
+   "year": 2008,
+   "type": "browser",
+   "text": "Google Chrome is released.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Google_Chrome"
+  },
+  {
+   "year": 2008,
+   "type": "milestone",
+   "text": "Apple’s App Store opens with 500 apps.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/App_Store_(Apple)"
+  },
+  {
+   "year": 2009,
+   "type": "crypto",
+   "text": "The Bitcoin genesis block is mined (3 January).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bitcoin"
+  },
+  {
+   "year": 2009,
+   "type": "meme",
+   "text": "Keyboard Cat plays them off.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Keyboard_Cat"
+  },
+  {
+   "year": 2009,
+   "type": "milestone",
+   "text": "WhatsApp is founded.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/WhatsApp"
+  },
+  {
+   "year": 2010,
+   "type": "crypto",
+   "text": "Bitcoin Pizza Day: 10,000 BTC for two pizzas (22 May).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/History_of_bitcoin"
+  },
+  {
+   "year": 2010,
+   "type": "milestone",
+   "text": "Instagram launches on iPhone.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Instagram"
+  },
+  {
+   "year": 2010,
+   "type": "meme",
+   "text": "“Double Rainbow… what does it mean?”",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Double_Rainbow_(viral_video)"
+  },
+  {
+   "year": 2011,
+   "type": "meme",
+   "text": "Nyan Cat and “Friday”.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Nyan_Cat"
+  },
+  {
+   "year": 2011,
+   "type": "milestone",
+   "text": "Snapchat launches (as Picaboo).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Snapchat"
+  },
+  {
+   "year": 2012,
+   "type": "meme",
+   "text": "“Gangnam Style” is the first YouTube video to hit a billion views.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Gangnam_Style"
+  },
+  {
+   "year": 2012,
+   "type": "meme",
+   "text": "Grumpy Cat.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Grumpy_Cat"
+  },
+  {
+   "year": 2013,
+   "type": "milestone",
+   "text": "Vine launches: six-second loops.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Vine_(service)"
+  },
+  {
+   "year": 2013,
+   "type": "meme",
+   "text": "Doge. Such meme. Very wow. (Dogecoin follows in December.)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Doge_(meme)"
+  },
+  {
+   "year": 2013,
+   "type": "meme",
+   "text": "The Harlem Shake.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Harlem_Shake_(meme)"
+  },
+  {
+   "year": 2014,
+   "type": "meme",
+   "text": "The Ice Bucket Challenge.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ice_Bucket_Challenge"
+  },
+  {
+   "year": 2014,
+   "type": "milestone",
+   "text": "musical.ly launches.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Musical.ly"
+  },
+  {
+   "year": 2015,
+   "type": "meme",
+   "text": "The dress: blue and black, or white and gold?",
+   "sourceUrl": "https://en.wikipedia.org/wiki/The_dress"
+  },
+  {
+   "year": 2015,
+   "type": "crypto",
+   "text": "Ethereum mainnet goes live (30 July).",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ethereum"
+  },
+  {
+   "year": 2016,
+   "type": "meme",
+   "text": "Pokémon Go sends everyone outside.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Go"
+  },
+  {
+   "year": 2016,
+   "type": "milestone",
+   "text": "Twitter announces Vine will shut down.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Vine_(service)"
+  },
+  {
+   "year": 2017,
+   "type": "crypto",
+   "text": "CryptoKitties congests the Ethereum network.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/CryptoKitties"
+  },
+  {
+   "year": 2017,
+   "type": "meme",
+   "text": "The Distracted Boyfriend meme.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Distracted_boyfriend_meme"
+  },
+  {
+   "year": 2018,
+   "type": "milestone",
+   "text": "musical.ly is merged into TikTok.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/TikTok"
+  },
+  {
+   "year": 2018,
+   "type": "meme",
+   "text": "Yanny or Laurel?",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Yanny_or_Laurel"
+  },
+  {
+   "year": 2019,
+   "type": "meme",
+   "text": "“Storm Area 51, They Can’t Stop All of Us.”",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Storm_Area_51"
+  },
+  {
+   "year": 2019,
+   "type": "meme",
+   "text": "“OK boomer.”",
+   "sourceUrl": "https://en.wikipedia.org/wiki/OK_boomer"
+  },
+  {
+   "year": 2020,
+   "type": "milestone",
+   "text": "The world moves onto Zoom.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Zoom_Video_Communications"
+  },
+  {
+   "year": 2020,
+   "type": "meme",
+   "text": "The Coffin Dance and Among Us.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Coffin_Dance"
+  },
+  {
+   "year": 2020,
+   "type": "crypto",
+   "text": "DeFi summer.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Decentralized_finance"
+  },
+  {
+   "year": 2021,
+   "type": "crypto",
+   "text": "NFT summer: Beeple’s “Everydays” sells for $69M at Christie’s.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Everydays:_the_First_5000_Days"
+  },
+  {
+   "year": 2021,
+   "type": "crypto",
+   "text": "Bored Ape Yacht Club mints in April.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bored_Ape_Yacht_Club"
+  },
+  {
+   "year": 2021,
+   "type": "meme",
+   "text": "GameStop and r/wallstreetbets.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/GameStop_short_squeeze"
+  },
+  {
+   "year": 2022,
+   "type": "milestone",
+   "text": "ChatGPT launches (30 November) and hits 1M users in 5 days.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/ChatGPT"
+  },
+  {
+   "year": 2022,
+   "type": "meme",
+   "text": "Wordle: green, yellow, grey squares everywhere.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Wordle"
+  },
+  {
+   "year": 2023,
+   "type": "milestone",
+   "text": "Anthropic releases Claude.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Claude_(language_model)"
+  },
+  {
+   "year": 2023,
+   "type": "meme",
+   "text": "Barbenheimer.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Barbenheimer"
+  },
+  {
+   "year": 2023,
+   "type": "crypto",
+   "text": "Base, an Ethereum L2, launches its mainnet.",
+   "sourceUrl": "https://base.org"
+  },
+  {
+   "year": 2024,
+   "type": "meme",
+   "text": "Moo Deng the baby pygmy hippo.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Moo_Deng"
+  },
+  {
+   "year": 2024,
+   "type": "crypto",
+   "text": "poidh — “pics or it didn’t happen” — runs open bounties on-chain.",
+   "sourceUrl": "https://poidh.xyz"
+  },
+  {
+   "year": 2025,
+   "type": "meme",
+   "text": "Italian brainrot.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Italian_brainrot"
+  },
+  {
+   "year": 2025,
+   "type": "meme",
+   "text": "Labubu dolls.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Labubu"
+  },
+  {
+   "year": 2026,
+   "type": "crypto",
+   "text": "poidh bounty #1585 asks for an internet nostalgia machine. You’re looking at one.",
+   "sourceUrl": "https://poidh.xyz/base/bounty/1585"
+  }
+ ]
+}
