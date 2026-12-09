@@ -36,6 +36,7 @@ Built for **[poidh bounty #1585](https://poidh.xyz/base/bounty/1585)**.
 - **Each year's desktop** shows 3–6 site icons for that year and a **facts sidebar** with connection, browser, page weight, milestones and memes. Every entry links to its source.
 - **Crypto chapter.** Sticky-note pins mark the Bitcoin whitepaper (2008), bitcointalk (2009–10), Ethereum (2015), CryptoKitties (2017), CryptoPunks and Bored Apes (NFT summer 2021), Base, and the final stop, **poidh.xyz**. They come from the same CDX resolver as everything else.
 - **Internet ID card.** Pick the year you first got online and get a shareable PNG with your browser, speed, top site and that year's meme.
+- **[/guestbook](https://eialy.vercel.app/guestbook)** is a 1999-style guestbook. It can be signed for free (entries stored in Vercel Blob, newest 50 shown). There is also an optional on-chain panel for **Base**: [`contracts/Guestbook.sol`](contracts/Guestbook.sol), where `sign(string)` emits `Signed`, `recent(50)` reads the latest entries and `count()` is the on-chain hit counter. It uses viem + wagmi and turns on once `VITE_GUESTBOOK_ADDRESS` is set.
 - **[/sources](https://eialy.vercel.app/sources)** is generated from the data files. It lists every snapshot (with its Wayback timestamp) and every fact (with its source URL), grouped by year.
 
 ## Authentic material, and where it comes from
@@ -102,6 +103,20 @@ The OG image (`public/og.png`, a 98-style dialog box that references bounty #158
 ```bash
 npx tsx scripts/og.ts   # needs Playwright available
 ```
+
+### Guestbook contract
+
+```bash
+npx tsx scripts/compile-guestbook.ts            # solc-js → contracts/Guestbook.json + src/lib/guestbookAbi.ts
+npm i --no-save ganache@7 && node contracts/Guestbook.test.mjs   # local EVM test
+DEPLOYER_PRIVATE_KEY=0x... npx tsx scripts/deploy-guestbook.ts   # Base mainnet (--sepolia for testnet)
+```
+
+Then set `VITE_GUESTBOOK_ADDRESS` in the Vercel project and redeploy.
+
+### Screenshots
+
+`scripts/screenshots.ts` captures `docs/screenshots/*.png` and the 1200×630 claim image `docs/claim-2005.png` from the live site. The archived pages have to really load, so it runs in GitHub Actions (`.github/workflows/screenshots.yml`), which commits the images back.
 
 ## Credits
 

@@ -1298,6 +1298,17 @@
   "laterCapture": false
  },
  {
+  "year": 2006,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20060101203753",
+  "archiveUrl": "https://web.archive.org/web/20060101203753/http://reddit.com:80/",
+  "original": "http://reddit.com:80/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
   "year": 2007,
   "site": "yahoo.com",
   "label": "Yahoo!",
@@ -1408,6 +1419,39 @@
   "laterCapture": false
  },
  {
+  "year": 2007,
+  "site": "twitter.com",
+  "label": "Twitter",
+  "timestamp": "20070104121900",
+  "archiveUrl": "https://web.archive.org/web/20070104121900/http://twitter.com:80/",
+  "original": "http://twitter.com:80/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2007,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20070103154335",
+  "archiveUrl": "https://web.archive.org/web/20070103154335/http://reddit.com:80/?",
+  "original": "http://reddit.com:80/?",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2007,
+  "site": "tumblr.com",
+  "label": "Tumblr",
+  "timestamp": "20070105095540",
+  "archiveUrl": "https://web.archive.org/web/20070105095540/http://tumblr.com:80/",
+  "original": "http://tumblr.com:80/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
   "year": 2008,
   "site": "google.com",
   "label": "Google",
@@ -1485,6 +1529,50 @@
   "laterCapture": false
  },
  {
+  "year": 2008,
+  "site": "twitter.com",
+  "label": "Twitter",
+  "timestamp": "20080101061456",
+  "archiveUrl": "https://web.archive.org/web/20080101061456/http://twitter.com:80/?",
+  "original": "http://twitter.com:80/?",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2008,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20080123070313",
+  "archiveUrl": "https://web.archive.org/web/20080123070313/http://reddit.com:80/",
+  "original": "http://reddit.com:80/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2008,
+  "site": "tumblr.com",
+  "label": "Tumblr",
+  "timestamp": "20080102093134",
+  "archiveUrl": "https://web.archive.org/web/20080102093134/http://www.tumblr.com:80/",
+  "original": "http://www.tumblr.com:80/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2008,
+  "site": "bitcoin.org/bitcoin.pdf",
+  "label": "Bitcoin whitepaper",
+  "timestamp": "20100704213649",
+  "archiveUrl": "https://web.archive.org/web/20100704213649/http://www.bitcoin.org:80/bitcoin.pdf",
+  "original": "http://www.bitcoin.org:80/bitcoin.pdf",
+  "note": "“Bitcoin: A Peer-to-Peer Electronic Cash System” by Satoshi Nakamoto, 31 Oct 2008. Earliest surviving capture (2010).",
+  "kind": "crypto",
+  "laterCapture": true
+ },
+ {
   "year": 2009,
   "site": "google.com",
   "label": "Google",
@@ -1540,6 +1628,72 @@
   "laterCapture": false
  },
  {
+  "year": 2009,
+  "site": "twitter.com",
+  "label": "Twitter",
+  "timestamp": "20090101001410",
+  "archiveUrl": "https://web.archive.org/web/20090101001410/http://twitter.com/",
+  "original": "http://twitter.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2009,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20090101155605",
+  "archiveUrl": "https://web.archive.org/web/20090101155605/http://www.reddit.com:80/",
+  "original": "http://www.reddit.com:80/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2009,
+  "site": "tumblr.com",
+  "label": "Tumblr",
+  "timestamp": "20090101104632",
+  "archiveUrl": "https://web.archive.org/web/20090101104632/http://www.tumblr.com:80/",
+  "original": "http://www.tumblr.com:80/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2009,
+  "site": "bitcoin.org/bitcoin.pdf",
+  "label": "Bitcoin whitepaper",
+  "timestamp": "20100704213649",
+  "archiveUrl": "https://web.archive.org/web/20100704213649/http://www.bitcoin.org:80/bitcoin.pdf",
+  "original": "http://www.bitcoin.org:80/bitcoin.pdf",
+  "note": "“Bitcoin: A Peer-to-Peer Electronic Cash System” by Satoshi Nakamoto, 31 Oct 2008. Earliest surviving capture (2010).",
+  "kind": "crypto",
+  "laterCapture": true
+ },
+ {
+  "year": 2009,
+  "site": "bitcoin.org",
+  "label": "bitcoin.org",
+  "timestamp": "20090131115053",
+  "archiveUrl": "https://web.archive.org/web/20090131115053/http://bitcoin.org:80/",
+  "original": "http://bitcoin.org:80/",
+  "note": "",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2009,
+  "site": "bitcoin.org/smf/",
+  "label": "Bitcoin Forum (bitcointalk)",
+  "timestamp": "20091215005450",
+  "archiveUrl": "https://web.archive.org/web/20091215005450/http://www.bitcoin.org:80/smf/",
+  "original": "http://www.bitcoin.org:80/smf/",
+  "note": "The forum started at bitcoin.org/smf in Nov 2009 before moving to bitcointalk.org.",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
   "year": 2010,
   "site": "google.com",
   "label": "Google",
@@ -1584,6 +1738,83 @@
   "laterCapture": false
  },
  {
+  "year": 2010,
+  "site": "twitter.com",
+  "label": "Twitter",
+  "timestamp": "20100101041725",
+  "archiveUrl": "https://web.archive.org/web/20100101041725/http://twitter.com/",
+  "original": "http://twitter.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2010,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20100102162716",
+  "archiveUrl": "https://web.archive.org/web/20100102162716/http://www.reddit.com:80/",
+  "original": "http://www.reddit.com:80/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2010,
+  "site": "tumblr.com",
+  "label": "Tumblr",
+  "timestamp": "20100101155849",
+  "archiveUrl": "https://web.archive.org/web/20100101155849/http://www.tumblr.com/",
+  "original": "http://www.tumblr.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2010,
+  "site": "instagram.com",
+  "label": "Instagram",
+  "timestamp": "20100907211021",
+  "archiveUrl": "https://web.archive.org/web/20100907211021/http://www.instagram.com:80/",
+  "original": "http://www.instagram.com:80/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2010,
+  "site": "bitcoin.org/bitcoin.pdf",
+  "label": "Bitcoin whitepaper",
+  "timestamp": "20100704213649",
+  "archiveUrl": "https://web.archive.org/web/20100704213649/http://www.bitcoin.org:80/bitcoin.pdf",
+  "original": "http://www.bitcoin.org:80/bitcoin.pdf",
+  "note": "“Bitcoin: A Peer-to-Peer Electronic Cash System” by Satoshi Nakamoto, 31 Oct 2008.",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2010,
+  "site": "bitcoin.org",
+  "label": "bitcoin.org",
+  "timestamp": "20100106082749",
+  "archiveUrl": "https://web.archive.org/web/20100106082749/http://www.bitcoin.org:80/",
+  "original": "http://www.bitcoin.org:80/",
+  "note": "",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2010,
+  "site": "bitcoin.org/smf/",
+  "label": "Bitcoin Forum (bitcointalk)",
+  "timestamp": "20100327205036",
+  "archiveUrl": "https://web.archive.org/web/20100327205036/http://www.bitcoin.org:80/smf/",
+  "original": "http://www.bitcoin.org:80/smf/",
+  "note": "The forum started at bitcoin.org/smf in Nov 2009 before moving to bitcointalk.org.",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
   "year": 2011,
   "site": "google.com",
   "label": "Google",
@@ -1617,6 +1848,72 @@
   "laterCapture": false
  },
  {
+  "year": 2011,
+  "site": "twitter.com",
+  "label": "Twitter",
+  "timestamp": "20110101014704",
+  "archiveUrl": "https://web.archive.org/web/20110101014704/http://twitter.com/",
+  "original": "http://twitter.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2011,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20110101081228",
+  "archiveUrl": "https://web.archive.org/web/20110101081228/http://www.reddit.com/",
+  "original": "http://www.reddit.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2011,
+  "site": "tumblr.com",
+  "label": "Tumblr",
+  "timestamp": "20110107193246",
+  "archiveUrl": "https://web.archive.org/web/20110107193246/http://www.tumblr.com/",
+  "original": "http://www.tumblr.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2011,
+  "site": "instagram.com",
+  "label": "Instagram",
+  "timestamp": "20110122192411",
+  "archiveUrl": "https://web.archive.org/web/20110122192411/http://instagram.com/",
+  "original": "http://instagram.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2011,
+  "site": "bitcoin.org",
+  "label": "bitcoin.org",
+  "timestamp": "20110111220252",
+  "archiveUrl": "https://web.archive.org/web/20110111220252/http://www.bitcoin.org/",
+  "original": "http://www.bitcoin.org/",
+  "note": "",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2011,
+  "site": "bitcointalk.org",
+  "label": "bitcointalk.org",
+  "timestamp": "20110710034118",
+  "archiveUrl": "https://web.archive.org/web/20110710034118/http://www.bitcointalk.org:80/",
+  "original": "http://www.bitcointalk.org:80/",
+  "note": "",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
   "year": 2012,
   "site": "google.com",
   "label": "Google",
@@ -1647,6 +1944,83 @@
   "original": "https://www.facebook.com/",
   "note": "",
   "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2012,
+  "site": "twitter.com",
+  "label": "Twitter",
+  "timestamp": "20120101001716",
+  "archiveUrl": "https://web.archive.org/web/20120101001716/http://twitter.com/",
+  "original": "http://twitter.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2012,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20120101002604",
+  "archiveUrl": "https://web.archive.org/web/20120101002604/http://www.reddit.com/",
+  "original": "http://www.reddit.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2012,
+  "site": "tumblr.com",
+  "label": "Tumblr",
+  "timestamp": "20120101020230",
+  "archiveUrl": "https://web.archive.org/web/20120101020230/https://www.tumblr.com/",
+  "original": "https://www.tumblr.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2012,
+  "site": "instagram.com",
+  "label": "Instagram",
+  "timestamp": "20120103092009",
+  "archiveUrl": "https://web.archive.org/web/20120103092009/http://instagram.com/",
+  "original": "http://instagram.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2012,
+  "site": "snapchat.com",
+  "label": "Snapchat",
+  "timestamp": "20120511053558",
+  "archiveUrl": "https://web.archive.org/web/20120511053558/http://www.snapchat.com:80/",
+  "original": "http://www.snapchat.com:80/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2012,
+  "site": "bitcoin.org",
+  "label": "bitcoin.org",
+  "timestamp": "20120101213618",
+  "archiveUrl": "https://web.archive.org/web/20120101213618/http://bitcoin.org:80/",
+  "original": "http://bitcoin.org:80/",
+  "note": "",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2012,
+  "site": "bitcointalk.org",
+  "label": "bitcointalk.org",
+  "timestamp": "20120103105734",
+  "archiveUrl": "https://web.archive.org/web/20120103105734/https://bitcointalk.org/",
+  "original": "https://bitcointalk.org/",
+  "note": "",
+  "kind": "crypto",
   "laterCapture": false
  },
  {
@@ -1694,6 +2068,94 @@
   "laterCapture": false
  },
  {
+  "year": 2013,
+  "site": "twitter.com",
+  "label": "Twitter",
+  "timestamp": "20130101000700",
+  "archiveUrl": "https://web.archive.org/web/20130101000700/https://twitter.com/",
+  "original": "https://twitter.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2013,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20130101085924",
+  "archiveUrl": "https://web.archive.org/web/20130101085924/http://www.reddit.com/",
+  "original": "http://www.reddit.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2013,
+  "site": "tumblr.com",
+  "label": "Tumblr",
+  "timestamp": "20130101042649",
+  "archiveUrl": "https://web.archive.org/web/20130101042649/https://www.tumblr.com/",
+  "original": "https://www.tumblr.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2013,
+  "site": "instagram.com",
+  "label": "Instagram",
+  "timestamp": "20130101044642",
+  "archiveUrl": "https://web.archive.org/web/20130101044642/http://instagram.com/",
+  "original": "http://instagram.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2013,
+  "site": "vine.co",
+  "label": "Vine",
+  "timestamp": "20130125010609",
+  "archiveUrl": "https://web.archive.org/web/20130125010609/http://vine.co/",
+  "original": "http://vine.co/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2013,
+  "site": "snapchat.com",
+  "label": "Snapchat",
+  "timestamp": "20130103041149",
+  "archiveUrl": "https://web.archive.org/web/20130103041149/http://www.snapchat.com:80/",
+  "original": "http://www.snapchat.com:80/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2013,
+  "site": "twitch.tv",
+  "label": "Twitch",
+  "timestamp": "20130101041905",
+  "archiveUrl": "https://web.archive.org/web/20130101041905/http://www.twitch.tv:80/",
+  "original": "http://www.twitch.tv:80/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2013,
+  "site": "bitcointalk.org",
+  "label": "bitcointalk.org",
+  "timestamp": "20130114043121",
+  "archiveUrl": "https://web.archive.org/web/20130114043121/https://bitcointalk.org/",
+  "original": "https://bitcointalk.org/",
+  "note": "",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
   "year": 2014,
   "site": "google.com",
   "label": "Google",
@@ -1724,6 +2186,94 @@
   "original": "https://www.facebook.com/",
   "note": "",
   "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2014,
+  "site": "twitter.com",
+  "label": "Twitter",
+  "timestamp": "20140101000208",
+  "archiveUrl": "https://web.archive.org/web/20140101000208/https://twitter.com/",
+  "original": "https://twitter.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2014,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20140101003131",
+  "archiveUrl": "https://web.archive.org/web/20140101003131/http://www.reddit.com/",
+  "original": "http://www.reddit.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2014,
+  "site": "tumblr.com",
+  "label": "Tumblr",
+  "timestamp": "20140101002515",
+  "archiveUrl": "https://web.archive.org/web/20140101002515/https://www.tumblr.com/",
+  "original": "https://www.tumblr.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2014,
+  "site": "instagram.com",
+  "label": "Instagram",
+  "timestamp": "20140101001611",
+  "archiveUrl": "https://web.archive.org/web/20140101001611/http://instagram.com/",
+  "original": "http://instagram.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2014,
+  "site": "vine.co",
+  "label": "Vine",
+  "timestamp": "20140102094103",
+  "archiveUrl": "https://web.archive.org/web/20140102094103/https://vine.co/",
+  "original": "https://vine.co/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2014,
+  "site": "snapchat.com",
+  "label": "Snapchat",
+  "timestamp": "20140103205002",
+  "archiveUrl": "https://web.archive.org/web/20140103205002/http://www.snapchat.com/",
+  "original": "http://www.snapchat.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2014,
+  "site": "twitch.tv",
+  "label": "Twitch",
+  "timestamp": "20140101003806",
+  "archiveUrl": "https://web.archive.org/web/20140101003806/http://www.twitch.tv/",
+  "original": "http://www.twitch.tv/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2014,
+  "site": "ethereum.org",
+  "label": "Ethereum",
+  "timestamp": "20140106005830",
+  "archiveUrl": "https://web.archive.org/web/20140106005830/http://www.ethereum.org:80/",
+  "original": "http://www.ethereum.org:80/",
+  "note": "",
+  "kind": "crypto",
   "laterCapture": false
  },
  {
@@ -1760,6 +2310,105 @@
   "laterCapture": false
  },
  {
+  "year": 2015,
+  "site": "twitter.com",
+  "label": "Twitter",
+  "timestamp": "20150101000708",
+  "archiveUrl": "https://web.archive.org/web/20150101000708/https://twitter.com/",
+  "original": "https://twitter.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2015,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20150101001210",
+  "archiveUrl": "https://web.archive.org/web/20150101001210/http://www.reddit.com/",
+  "original": "http://www.reddit.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2015,
+  "site": "tumblr.com",
+  "label": "Tumblr",
+  "timestamp": "20150101003106",
+  "archiveUrl": "https://web.archive.org/web/20150101003106/https://www.tumblr.com/",
+  "original": "https://www.tumblr.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2015,
+  "site": "instagram.com",
+  "label": "Instagram",
+  "timestamp": "20150101001623",
+  "archiveUrl": "https://web.archive.org/web/20150101001623/http://instagram.com/",
+  "original": "http://instagram.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2015,
+  "site": "vine.co",
+  "label": "Vine",
+  "timestamp": "20150101000645",
+  "archiveUrl": "https://web.archive.org/web/20150101000645/https://vine.co/",
+  "original": "https://vine.co/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2015,
+  "site": "snapchat.com",
+  "label": "Snapchat",
+  "timestamp": "20150107114433",
+  "archiveUrl": "https://web.archive.org/web/20150107114433/https://www.snapchat.com/",
+  "original": "https://www.snapchat.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2015,
+  "site": "musical.ly",
+  "label": "musical.ly",
+  "timestamp": "20150217040727",
+  "archiveUrl": "https://web.archive.org/web/20150217040727/http://www.musical.ly:80/",
+  "original": "http://www.musical.ly:80/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2015,
+  "site": "twitch.tv",
+  "label": "Twitch",
+  "timestamp": "20150101023650",
+  "archiveUrl": "https://web.archive.org/web/20150101023650/http://www.twitch.tv/",
+  "original": "http://www.twitch.tv/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2015,
+  "site": "ethereum.org",
+  "label": "Ethereum",
+  "timestamp": "20150103173355",
+  "archiveUrl": "https://web.archive.org/web/20150103173355/https://www.ethereum.org/",
+  "original": "https://www.ethereum.org/",
+  "note": "",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
   "year": 2016,
   "site": "google.com",
   "label": "Google",
@@ -1793,6 +2442,94 @@
   "laterCapture": false
  },
  {
+  "year": 2016,
+  "site": "twitter.com",
+  "label": "Twitter",
+  "timestamp": "20160101000150",
+  "archiveUrl": "https://web.archive.org/web/20160101000150/https://twitter.com/",
+  "original": "https://twitter.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2016,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20160101002509",
+  "archiveUrl": "https://web.archive.org/web/20160101002509/https://www.reddit.com/",
+  "original": "https://www.reddit.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2016,
+  "site": "instagram.com",
+  "label": "Instagram",
+  "timestamp": "20160101004120",
+  "archiveUrl": "https://web.archive.org/web/20160101004120/https://www.instagram.com/",
+  "original": "https://www.instagram.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2016,
+  "site": "vine.co",
+  "label": "Vine",
+  "timestamp": "20160101005617",
+  "archiveUrl": "https://web.archive.org/web/20160101005617/https://vine.co/",
+  "original": "https://vine.co/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2016,
+  "site": "snapchat.com",
+  "label": "Snapchat",
+  "timestamp": "20160102014535",
+  "archiveUrl": "https://web.archive.org/web/20160102014535/https://www.snapchat.com/",
+  "original": "https://www.snapchat.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2016,
+  "site": "musical.ly",
+  "label": "musical.ly",
+  "timestamp": "20160111045344",
+  "archiveUrl": "https://web.archive.org/web/20160111045344/http://musical.ly/",
+  "original": "http://musical.ly/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2016,
+  "site": "twitch.tv",
+  "label": "Twitch",
+  "timestamp": "20160101013626",
+  "archiveUrl": "https://web.archive.org/web/20160101013626/http://www.twitch.tv/",
+  "original": "http://www.twitch.tv/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2016,
+  "site": "ethereum.org",
+  "label": "Ethereum",
+  "timestamp": "20160111224021",
+  "archiveUrl": "https://web.archive.org/web/20160111224021/https://ethereum.org/",
+  "original": "https://ethereum.org/",
+  "note": "",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
   "year": 2017,
   "site": "google.com",
   "label": "Google",
@@ -1812,6 +2549,94 @@
   "original": "https://www.youtube.com/",
   "note": "",
   "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2017,
+  "site": "twitter.com",
+  "label": "Twitter",
+  "timestamp": "20170101001618",
+  "archiveUrl": "https://web.archive.org/web/20170101001618/https://twitter.com/",
+  "original": "https://twitter.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2017,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20170101000339",
+  "archiveUrl": "https://web.archive.org/web/20170101000339/https://www.reddit.com/",
+  "original": "https://www.reddit.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2017,
+  "site": "instagram.com",
+  "label": "Instagram",
+  "timestamp": "20170101003745",
+  "archiveUrl": "https://web.archive.org/web/20170101003745/https://www.instagram.com/",
+  "original": "https://www.instagram.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2017,
+  "site": "snapchat.com",
+  "label": "Snapchat",
+  "timestamp": "20170101181207",
+  "archiveUrl": "https://web.archive.org/web/20170101181207/https://www.snapchat.com/",
+  "original": "https://www.snapchat.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2017,
+  "site": "musical.ly",
+  "label": "musical.ly",
+  "timestamp": "20170206183612",
+  "archiveUrl": "https://web.archive.org/web/20170206183612/https://musical.ly/",
+  "original": "https://musical.ly/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2017,
+  "site": "twitch.tv",
+  "label": "Twitch",
+  "timestamp": "20170101132537",
+  "archiveUrl": "https://web.archive.org/web/20170101132537/https://www.twitch.tv/",
+  "original": "https://www.twitch.tv/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2017,
+  "site": "cryptokitties.co",
+  "label": "CryptoKitties",
+  "timestamp": "20171018012817",
+  "archiveUrl": "https://web.archive.org/web/20171018012817/https://www.cryptokitties.co/",
+  "original": "https://www.cryptokitties.co/",
+  "note": "The game that clogged Ethereum in Dec 2017.",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2017,
+  "site": "larvalabs.com/cryptopunks",
+  "label": "CryptoPunks",
+  "timestamp": "20170610130217",
+  "archiveUrl": "https://web.archive.org/web/20170610130217/http://www.larvalabs.com/cryptopunks",
+  "original": "http://www.larvalabs.com/cryptopunks",
+  "note": "",
+  "kind": "crypto",
   "laterCapture": false
  },
  {
@@ -1837,6 +2662,105 @@
   "laterCapture": false
  },
  {
+  "year": 2018,
+  "site": "twitter.com",
+  "label": "Twitter",
+  "timestamp": "20180101001032",
+  "archiveUrl": "https://web.archive.org/web/20180101001032/https://twitter.com/",
+  "original": "https://twitter.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2018,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20180101000724",
+  "archiveUrl": "https://web.archive.org/web/20180101000724/https://www.reddit.com/",
+  "original": "https://www.reddit.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2018,
+  "site": "instagram.com",
+  "label": "Instagram",
+  "timestamp": "20180101031723",
+  "archiveUrl": "https://web.archive.org/web/20180101031723/https://www.instagram.com/",
+  "original": "https://www.instagram.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2018,
+  "site": "snapchat.com",
+  "label": "Snapchat",
+  "timestamp": "20180101214749",
+  "archiveUrl": "https://web.archive.org/web/20180101214749/https://www.snapchat.com/",
+  "original": "https://www.snapchat.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2018,
+  "site": "tiktok.com",
+  "label": "TikTok",
+  "timestamp": "20180724030059",
+  "archiveUrl": "https://web.archive.org/web/20180724030059/https://www.tiktok.com/",
+  "original": "https://www.tiktok.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2018,
+  "site": "twitch.tv",
+  "label": "Twitch",
+  "timestamp": "20180101002449",
+  "archiveUrl": "https://web.archive.org/web/20180101002449/https://www.twitch.tv/",
+  "original": "https://www.twitch.tv/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2018,
+  "site": "cryptokitties.co",
+  "label": "CryptoKitties",
+  "timestamp": "20180104221712",
+  "archiveUrl": "https://web.archive.org/web/20180104221712/https://www.cryptokitties.co/",
+  "original": "https://www.cryptokitties.co/",
+  "note": "The game that clogged Ethereum in Dec 2017.",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2018,
+  "site": "larvalabs.com/cryptopunks",
+  "label": "CryptoPunks",
+  "timestamp": "20180108193916",
+  "archiveUrl": "https://web.archive.org/web/20180108193916/https://www.larvalabs.com/cryptopunks",
+  "original": "https://www.larvalabs.com/cryptopunks",
+  "note": "",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2018,
+  "site": "opensea.io",
+  "label": "OpenSea",
+  "timestamp": "20180215003048",
+  "archiveUrl": "https://web.archive.org/web/20180215003048/https://opensea.io/",
+  "original": "https://opensea.io/",
+  "note": "NFT summer 2021 ran through here.",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
   "year": 2019,
   "site": "google.com",
   "label": "Google",
@@ -1856,6 +2780,94 @@
   "original": "https://www.youtube.com/",
   "note": "",
   "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2019,
+  "site": "twitter.com",
+  "label": "Twitter",
+  "timestamp": "20190101000036",
+  "archiveUrl": "https://web.archive.org/web/20190101000036/https://twitter.com/",
+  "original": "https://twitter.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2019,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20190101001503",
+  "archiveUrl": "https://web.archive.org/web/20190101001503/https://www.reddit.com/",
+  "original": "https://www.reddit.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2019,
+  "site": "instagram.com",
+  "label": "Instagram",
+  "timestamp": "20190101000005",
+  "archiveUrl": "https://web.archive.org/web/20190101000005/https://www.instagram.com/",
+  "original": "https://www.instagram.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2019,
+  "site": "snapchat.com",
+  "label": "Snapchat",
+  "timestamp": "20190101091823",
+  "archiveUrl": "https://web.archive.org/web/20190101091823/https://www.snapchat.com/",
+  "original": "https://www.snapchat.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2019,
+  "site": "tiktok.com",
+  "label": "TikTok",
+  "timestamp": "20190101155114",
+  "archiveUrl": "https://web.archive.org/web/20190101155114/https://www.tiktok.com/",
+  "original": "https://www.tiktok.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2019,
+  "site": "twitch.tv",
+  "label": "Twitch",
+  "timestamp": "20190101020814",
+  "archiveUrl": "https://web.archive.org/web/20190101020814/https://www.twitch.tv/",
+  "original": "https://www.twitch.tv/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2019,
+  "site": "larvalabs.com/cryptopunks",
+  "label": "CryptoPunks",
+  "timestamp": "20190102112211",
+  "archiveUrl": "https://web.archive.org/web/20190102112211/https://www.larvalabs.com/cryptopunks",
+  "original": "https://www.larvalabs.com/cryptopunks",
+  "note": "",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2019,
+  "site": "opensea.io",
+  "label": "OpenSea",
+  "timestamp": "20190101100850",
+  "archiveUrl": "https://web.archive.org/web/20190101100850/https://opensea.io/",
+  "original": "https://opensea.io/",
+  "note": "NFT summer 2021 ran through here.",
+  "kind": "crypto",
   "laterCapture": false
  },
  {
@@ -1892,6 +2904,72 @@
   "laterCapture": false
  },
  {
+  "year": 2020,
+  "site": "twitter.com",
+  "label": "Twitter",
+  "timestamp": "20200101001434",
+  "archiveUrl": "https://web.archive.org/web/20200101001434/https://twitter.com/",
+  "original": "https://twitter.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2020,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20200101000100",
+  "archiveUrl": "https://web.archive.org/web/20200101000100/https://www.reddit.com/",
+  "original": "https://www.reddit.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2020,
+  "site": "tiktok.com",
+  "label": "TikTok",
+  "timestamp": "20200205075356",
+  "archiveUrl": "https://web.archive.org/web/20200205075356/https://www.tiktok.com/",
+  "original": "https://www.tiktok.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2020,
+  "site": "zoom.us",
+  "label": "Zoom",
+  "timestamp": "20200101200132",
+  "archiveUrl": "https://web.archive.org/web/20200101200132/https://www.zoom.us/",
+  "original": "https://www.zoom.us/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2020,
+  "site": "larvalabs.com/cryptopunks",
+  "label": "CryptoPunks",
+  "timestamp": "20200330221504",
+  "archiveUrl": "https://web.archive.org/web/20200330221504/https://www.larvalabs.com/cryptopunks",
+  "original": "https://www.larvalabs.com/cryptopunks",
+  "note": "",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2020,
+  "site": "opensea.io",
+  "label": "OpenSea",
+  "timestamp": "20200316173117",
+  "archiveUrl": "https://web.archive.org/web/20200316173117/https://opensea.io/",
+  "original": "https://opensea.io/",
+  "note": "NFT summer 2021 ran through here.",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
   "year": 2021,
   "site": "google.com",
   "label": "Google",
@@ -1911,6 +2989,83 @@
   "original": "https://www.youtube.com/",
   "note": "",
   "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2021,
+  "site": "twitter.com",
+  "label": "Twitter",
+  "timestamp": "20210101000803",
+  "archiveUrl": "https://web.archive.org/web/20210101000803/https://twitter.com/",
+  "original": "https://twitter.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2021,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20210101000141",
+  "archiveUrl": "https://web.archive.org/web/20210101000141/https://www.reddit.com/",
+  "original": "https://www.reddit.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2021,
+  "site": "tiktok.com",
+  "label": "TikTok",
+  "timestamp": "20210101004228",
+  "archiveUrl": "https://web.archive.org/web/20210101004228/https://www.tiktok.com/",
+  "original": "https://www.tiktok.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2021,
+  "site": "zoom.us",
+  "label": "Zoom",
+  "timestamp": "20210101020339",
+  "archiveUrl": "https://web.archive.org/web/20210101020339/https://zoom.us/",
+  "original": "https://zoom.us/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2021,
+  "site": "larvalabs.com/cryptopunks",
+  "label": "CryptoPunks",
+  "timestamp": "20210126131230",
+  "archiveUrl": "https://web.archive.org/web/20210126131230/https://larvalabs.com/cryptopunks",
+  "original": "https://larvalabs.com/cryptopunks",
+  "note": "",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2021,
+  "site": "opensea.io",
+  "label": "OpenSea",
+  "timestamp": "20210119144655",
+  "archiveUrl": "https://web.archive.org/web/20210119144655/https://opensea.io/",
+  "original": "https://opensea.io/",
+  "note": "NFT summer 2021 ran through here.",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2021,
+  "site": "boredapeyachtclub.com",
+  "label": "Bored Ape Yacht Club",
+  "timestamp": "20210417011534",
+  "archiveUrl": "https://web.archive.org/web/20210417011534/https://boredapeyachtclub.com/",
+  "original": "https://boredapeyachtclub.com/",
+  "note": "",
+  "kind": "crypto",
   "laterCapture": false
  },
  {
@@ -1947,6 +3102,61 @@
   "laterCapture": false
  },
  {
+  "year": 2022,
+  "site": "twitter.com",
+  "label": "Twitter",
+  "timestamp": "20220101000136",
+  "archiveUrl": "https://web.archive.org/web/20220101000136/https://twitter.com/",
+  "original": "https://twitter.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2022,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20220101000743",
+  "archiveUrl": "https://web.archive.org/web/20220101000743/https://www.reddit.com/",
+  "original": "https://www.reddit.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2022,
+  "site": "tiktok.com",
+  "label": "TikTok",
+  "timestamp": "20220101000126",
+  "archiveUrl": "https://web.archive.org/web/20220101000126/https://www.tiktok.com/",
+  "original": "https://www.tiktok.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2022,
+  "site": "opensea.io",
+  "label": "OpenSea",
+  "timestamp": "20220101020336",
+  "archiveUrl": "https://web.archive.org/web/20220101020336/https://opensea.io/",
+  "original": "https://opensea.io/",
+  "note": "NFT summer 2021 ran through here.",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2022,
+  "site": "boredapeyachtclub.com",
+  "label": "Bored Ape Yacht Club",
+  "timestamp": "20220101002126",
+  "archiveUrl": "https://web.archive.org/web/20220101002126/https://boredapeyachtclub.com/",
+  "original": "https://boredapeyachtclub.com/",
+  "note": "",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
   "year": 2023,
   "site": "google.com",
   "label": "Google",
@@ -1966,6 +3176,72 @@
   "original": "https://www.youtube.com/",
   "note": "",
   "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2023,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20230101000101",
+  "archiveUrl": "https://web.archive.org/web/20230101000101/https://www.reddit.com/",
+  "original": "https://www.reddit.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2023,
+  "site": "tiktok.com",
+  "label": "TikTok",
+  "timestamp": "20230101000053",
+  "archiveUrl": "https://web.archive.org/web/20230101000053/https://www.tiktok.com/",
+  "original": "https://www.tiktok.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2023,
+  "site": "claude.ai",
+  "label": "Claude",
+  "timestamp": "20230129153416",
+  "archiveUrl": "https://web.archive.org/web/20230129153416/https://claude.ai/",
+  "original": "https://claude.ai/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2023,
+  "site": "x.com",
+  "label": "X",
+  "timestamp": "20230107032719",
+  "archiveUrl": "https://web.archive.org/web/20230107032719/https://x.com/",
+  "original": "https://x.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2023,
+  "site": "opensea.io",
+  "label": "OpenSea",
+  "timestamp": "20230101111354",
+  "archiveUrl": "https://web.archive.org/web/20230101111354/https://opensea.io/",
+  "original": "https://opensea.io/",
+  "note": "NFT summer 2021 ran through here.",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2023,
+  "site": "base.org",
+  "label": "Base",
+  "timestamp": "20230223151903",
+  "archiveUrl": "https://web.archive.org/web/20230223151903/https://base.org/",
+  "original": "https://base.org/",
+  "note": "",
+  "kind": "crypto",
   "laterCapture": false
  },
  {
@@ -2002,6 +3278,94 @@
   "laterCapture": false
  },
  {
+  "year": 2024,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20240101021209",
+  "archiveUrl": "https://web.archive.org/web/20240101021209/https://www.reddit.com/",
+  "original": "https://www.reddit.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2024,
+  "site": "tiktok.com",
+  "label": "TikTok",
+  "timestamp": "20240101000502",
+  "archiveUrl": "https://web.archive.org/web/20240101000502/https://www.tiktok.com/",
+  "original": "https://www.tiktok.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2024,
+  "site": "chat.openai.com",
+  "label": "ChatGPT",
+  "timestamp": "20240301043028",
+  "archiveUrl": "https://web.archive.org/web/20240301043028/https://chat.openai.com/",
+  "original": "https://chat.openai.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2024,
+  "site": "claude.ai",
+  "label": "Claude",
+  "timestamp": "20240101023224",
+  "archiveUrl": "https://web.archive.org/web/20240101023224/https://claude.ai/",
+  "original": "https://claude.ai/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2024,
+  "site": "x.com",
+  "label": "X",
+  "timestamp": "20240517225828",
+  "archiveUrl": "https://web.archive.org/web/20240517225828/https://x.com/",
+  "original": "https://x.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2024,
+  "site": "opensea.io",
+  "label": "OpenSea",
+  "timestamp": "20240101115611",
+  "archiveUrl": "https://web.archive.org/web/20240101115611/https://opensea.io/",
+  "original": "https://opensea.io/",
+  "note": "NFT summer 2021 ran through here.",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2024,
+  "site": "base.org",
+  "label": "Base",
+  "timestamp": "20240103052814",
+  "archiveUrl": "https://web.archive.org/web/20240103052814/https://base.org/",
+  "original": "https://base.org/",
+  "note": "",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2024,
+  "site": "poidh.xyz",
+  "label": "poidh — pics or it didn’t happen",
+  "timestamp": "20240227091114",
+  "archiveUrl": "https://web.archive.org/web/20240227091114/https://poidh.xyz/",
+  "original": "https://poidh.xyz/",
+  "note": "The final stop: on-chain bounties. This app was built for poidh bounty #1585.",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
   "year": 2025,
   "site": "google.com",
   "label": "Google",
@@ -2035,6 +3399,94 @@
   "laterCapture": false
  },
  {
+  "year": 2025,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20250101015300",
+  "archiveUrl": "https://web.archive.org/web/20250101015300/https://www.reddit.com/",
+  "original": "https://www.reddit.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2025,
+  "site": "tiktok.com",
+  "label": "TikTok",
+  "timestamp": "20250101053049",
+  "archiveUrl": "https://web.archive.org/web/20250101053049/https://www.tiktok.com/",
+  "original": "https://www.tiktok.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2025,
+  "site": "chatgpt.com",
+  "label": "ChatGPT",
+  "timestamp": "20250101001552",
+  "archiveUrl": "https://web.archive.org/web/20250101001552/https://chatgpt.com/",
+  "original": "https://chatgpt.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2025,
+  "site": "claude.ai",
+  "label": "Claude",
+  "timestamp": "20250101054418",
+  "archiveUrl": "https://web.archive.org/web/20250101054418/https://claude.ai/",
+  "original": "https://claude.ai/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2025,
+  "site": "x.com",
+  "label": "X",
+  "timestamp": "20250101014049",
+  "archiveUrl": "https://web.archive.org/web/20250101014049/https://x.com/",
+  "original": "https://x.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2025,
+  "site": "opensea.io",
+  "label": "OpenSea",
+  "timestamp": "20250104064809",
+  "archiveUrl": "https://web.archive.org/web/20250104064809/https://opensea.io/",
+  "original": "https://opensea.io/",
+  "note": "NFT summer 2021 ran through here.",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2025,
+  "site": "base.org",
+  "label": "Base",
+  "timestamp": "20250103231832",
+  "archiveUrl": "https://web.archive.org/web/20250103231832/https://www.base.org/",
+  "original": "https://www.base.org/",
+  "note": "",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2025,
+  "site": "poidh.xyz",
+  "label": "poidh — pics or it didn’t happen",
+  "timestamp": "20250114115953",
+  "archiveUrl": "https://web.archive.org/web/20250114115953/https://poidh.xyz/",
+  "original": "https://poidh.xyz/",
+  "note": "The final stop: on-chain bounties. This app was built for poidh bounty #1585.",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
   "year": 2026,
   "site": "google.com",
   "label": "Google",
@@ -2054,6 +3506,94 @@
   "original": "https://www.youtube.com/",
   "note": "",
   "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2026,
+  "site": "reddit.com",
+  "label": "reddit",
+  "timestamp": "20260101000631",
+  "archiveUrl": "https://web.archive.org/web/20260101000631/https://www.reddit.com/",
+  "original": "https://www.reddit.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2026,
+  "site": "tiktok.com",
+  "label": "TikTok",
+  "timestamp": "20260101023656",
+  "archiveUrl": "https://web.archive.org/web/20260101023656/https://www.tiktok.com/",
+  "original": "https://www.tiktok.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2026,
+  "site": "chatgpt.com",
+  "label": "ChatGPT",
+  "timestamp": "20260101031839",
+  "archiveUrl": "https://web.archive.org/web/20260101031839/https://chatgpt.com/",
+  "original": "https://chatgpt.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2026,
+  "site": "claude.ai",
+  "label": "Claude",
+  "timestamp": "20260101023256",
+  "archiveUrl": "https://web.archive.org/web/20260101023256/https://claude.ai/",
+  "original": "https://claude.ai/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2026,
+  "site": "x.com",
+  "label": "X",
+  "timestamp": "20260101003303",
+  "archiveUrl": "https://web.archive.org/web/20260101003303/https://x.com/",
+  "original": "https://x.com/",
+  "note": "",
+  "kind": "site",
+  "laterCapture": false
+ },
+ {
+  "year": 2026,
+  "site": "opensea.io",
+  "label": "OpenSea",
+  "timestamp": "20260101014134",
+  "archiveUrl": "https://web.archive.org/web/20260101014134/https://opensea.io/",
+  "original": "https://opensea.io/",
+  "note": "NFT summer 2021 ran through here.",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2026,
+  "site": "base.org",
+  "label": "Base",
+  "timestamp": "20260101081902",
+  "archiveUrl": "https://web.archive.org/web/20260101081902/https://www.base.org/",
+  "original": "https://www.base.org/",
+  "note": "",
+  "kind": "crypto",
+  "laterCapture": false
+ },
+ {
+  "year": 2026,
+  "site": "poidh.xyz",
+  "label": "poidh — pics or it didn’t happen",
+  "timestamp": "20260120230007",
+  "archiveUrl": "https://web.archive.org/web/20260120230007/https://poidh.xyz/",
+  "original": "https://poidh.xyz/",
+  "note": "The final stop: on-chain bounties. This app was built for poidh bounty #1585.",
+  "kind": "crypto",
   "laterCapture": false
  }
 ]
