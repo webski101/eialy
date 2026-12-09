@@ -3,5 +3,10 @@
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "rewrites": [{ "source": "/((?!assets/|og\\.png|favicon\\.svg|snapshots/).*)", "destination": "/index.html" }]
+  "rewrites": [
+    {
+      "source": "/((?!api/|assets/|og\\.png|favicon\\.svg|snapshots/).*)",
+      "destination": "/index.html"
+    }
+  ]
 }

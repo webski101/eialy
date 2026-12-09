@@ -28,6 +28,13 @@ export async function applyTheme(era: EraId) {
   if (current === era) styleEl.textContent = css;
 }
 
+/** Plain pages (/sources, /guestbook) use their own styles and no OS library CSS. */
+export function clearTheme(page: string) {
+  document.documentElement.dataset.era = page;
+  current = null;
+  if (styleEl) styleEl.textContent = '';
+}
+
 /** Preload all library CSS so era switches are instant after the first paint. */
 export function preloadThemes() {
   Object.values(loaders).forEach((l) => void l?.());

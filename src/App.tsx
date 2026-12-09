@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { clampYear, eraFor, type EraId } from './lib/data';
-import { applyTheme, preloadThemes } from './lib/theme';
+import { applyTheme, clearTheme, preloadThemes } from './lib/theme';
 import { startup } from './lib/audio';
 import { useRoute } from './lib/router';
 import YearDial from './components/YearDial';
@@ -49,9 +49,10 @@ export default function App() {
   const setYear = useCallback((y: number) => setYearState(clampYear(y)), []);
 
   useEffect(() => {
+    if (route !== '/') { clearTheme(route.slice(1)); return; }
     void applyTheme(era);
     preloadThemes();
-  }, [era]);
+  }, [era, route]);
 
   // Reboot into the new era when it changes; a quick CRT flicker for a plain year change.
   useEffect(() => {

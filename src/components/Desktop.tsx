@@ -103,8 +103,8 @@ export default function Desktop({ year, onYear }: { year: number; onYear: (y: nu
           <button className={`tray-btn ${t1 ? 'on' : ''}`} onClick={toggleT1} title="T1 mode: skip the slow loading" aria-pressed={t1}>
             {t1 ? 'T1 ⚡' : 'T1'}
           </button>
-          <button className="tray-btn" onClick={() => setMuted(!muted)} aria-pressed={!muted} title={muted ? 'Sound is off — click to unmute' : 'Mute'}>
-            {muted ? '🔇' : '🔊'}
+          <button className="tray-btn" onClick={() => setMuted(!muted)} aria-pressed={!muted} aria-label={muted ? 'Unmute sound' : 'Mute sound'} title={muted ? 'Sound is off — click to unmute' : 'Mute'}>
+            <SpeakerIcon muted={muted} />
           </button>
           <span className="clock">{year}</span>
         </span>
@@ -112,5 +112,16 @@ export default function Desktop({ year, onYear }: { year: number; onYear: (y: nu
 
       {idCard && <IdCard initialYear={year} onClose={() => setIdCard(false)} onYear={onYear} />}
     </div>
+  );
+}
+
+function SpeakerIcon({ muted }: { muted: boolean }) {
+  return (
+    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden shapeRendering="crispEdges" style={{ display: 'block' }}>
+      <path d="M2 6h3l4-3v10l-4-3H2z" fill="currentColor" />
+      {muted
+        ? <path d="M11 6l4 4M15 6l-4 4" stroke="currentColor" strokeWidth="1.5" />
+        : <path d="M11 5.5q2 2.5 0 5M13 4q3.5 4 0 8" stroke="currentColor" strokeWidth="1.2" fill="none" />}
+    </svg>
   );
 }

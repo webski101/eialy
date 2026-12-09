@@ -162,3 +162,8 @@
 [data-era="now"] .pin { background: #fef3c7; }
 [data-era="now"] a { color: #c4b5fd; }
 [data-era="now"] .site-footer { background: rgba(255,255,255,.03); }
+
+/* 98.css draws button text as a transparent glyph with a text-shadow, which turns
+   emoji and currentColor SVGs into black silhouettes. Use plain ink instead. */
+html[data-era="homestead"] button:not(:disabled),
+html[data-era="56k"] button:not(:disabled) { color: #222; text-shadow: none; }
