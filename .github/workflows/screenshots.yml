@@ -1,0 +1,33 @@
+# Captures README screenshots + the claim image from the live site (needs archive.org access),
+# then commits them back to the branch. Re-run by editing docs/screenshots.trigger.
+name: screenshots
+on:
+  push:
+    paths:
+      - scripts/screenshots.ts
+      - .github/workflows/screenshots.yml
+      - docs/screenshots.trigger
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - run: npm i --no-save playwright && npx playwright install --with-deps chromium
+      - run: npx tsx scripts/screenshots.ts
+        env:
+          BASE: https://eialy.vercel.app
+      - name: Commit screenshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/screenshots docs/claim-2005.png
+          git diff --cached --quiet || git commit -m "Update screenshots from the live site"
+          git push
