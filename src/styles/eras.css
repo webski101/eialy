@@ -145,6 +145,9 @@
 [data-era="now"] .window { background: rgba(24,24,32,.75); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,.08); border-radius: 14px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,.5); }
 [data-era="now"] .title-bar { display: flex; align-items: center; justify-content: space-between; flex-direction: row-reverse; height: 38px; padding: 0 12px; font-size: 13px; color: #a1a1aa; }
 [data-era="now"] .title-bar-controls { display: flex; gap: 8px; }
+[data-era="now"] .title-bar-controls button[aria-label="Close"] { order: 0; }
+[data-era="now"] .title-bar-controls::before { content: ""; order: 1; width: 12px; height: 12px; border-radius: 50%; background: #eab308; }
+[data-era="now"] .title-bar-controls button[aria-label="Maximize"] { order: 2; }
 [data-era="now"] .title-bar-controls button { all: unset; cursor: pointer; width: 12px; height: 12px; border-radius: 50%; background: #3f3f46; }
 [data-era="now"] .title-bar-controls button[aria-label="Close"] { background: #ef4444; }
 [data-era="now"] .title-bar-controls button[aria-label="Maximize"] { background: #22c55e; }
@@ -167,3 +170,5 @@
    emoji and currentColor SVGs into black silhouettes. Use plain ink instead. */
 html[data-era="homestead"] button:not(:disabled),
 html[data-era="56k"] button:not(:disabled) { color: #222; text-shadow: none; }
+
+[data-era="aero"] .icon-label { color: #fff; text-shadow: 0 0 6px rgba(0,0,0,.9), 0 1px 2px #000; }

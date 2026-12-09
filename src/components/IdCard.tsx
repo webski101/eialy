@@ -49,8 +49,8 @@ export default function IdCard({ initialYear, onClose, onYear }: { initialYear: 
   };
 
   return (
-    <div className="modal-backdrop" onClick={onClose}>
-      <div className="window idcard-window active" role="dialog" aria-label="Internet ID card" onClick={(e) => e.stopPropagation()}>
+    <div className="modal-backdrop" onClick={onClose} role="dialog" aria-modal="true" aria-label="Internet ID card">
+      <div className="window idcard-window active" onClick={(e) => e.stopPropagation()}>
         <div className="title-bar">
           <div className="title-bar-text">Internet ID card</div>
           <div className="title-bar-controls">

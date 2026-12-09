@@ -116,7 +116,7 @@ export default function BrowserWindow({
   const browser = browserFor(year).name;
 
   return (
-    <div className={`window browser ${maximized ? 'maximized' : ''} active`} role="dialog" aria-label={`${snap.label} in ${browser}`}>
+    <div className={`window browser ${maximized ? 'maximized' : ''} active`} role="region" aria-label={`${snap.label} in ${browser}`}>
       <div className="title-bar">
         <div className="title-bar-text">{snap.label} — {browser}</div>
         <div className="title-bar-controls">

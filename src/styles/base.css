@@ -32,7 +32,8 @@ a { color: inherit; }
 .desktop.busy, .desktop.busy * { cursor: var(--cursor-busy, progress) !important; }
 .desktop-bg { position: absolute; inset: 0; z-index: 0; background: var(--desk); }
 .icons { grid-area: icons; position: relative; z-index: 1; display: flex; flex-direction: column; gap: 6px; padding: 10px 6px; overflow-y: auto; align-items: center; }
-.icon { all: unset; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 92px; padding: 4px 2px; cursor: inherit; text-align: center; }
+.icon, nav.icons > button.icon { all: unset; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 92px; padding: 4px 2px; cursor: inherit; text-align: center; }
+nav.icons > button.icon::before, nav.icons > button.icon::after { content: none !important; display: none !important; }
 .icon .site-icon { width: 36px; height: 36px; }
 .icon-label { font-size: 12px; line-height: 1.15; padding: 1px 3px; color: var(--icon-ink, #fff); text-shadow: var(--icon-shadow, none); word-break: break-word; }
 .icon:focus-visible .icon-label, .icon.selected .icon-label { background: var(--select-bg, #000080); color: #fff; outline: 1px dotted #fff; }
