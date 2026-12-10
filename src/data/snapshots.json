@@ -1871,17 +1871,6 @@
  },
  {
   "year": 2011,
-  "site": "instagram.com",
-  "label": "Instagram",
-  "timestamp": "20110122192411",
-  "archiveUrl": "https://web.archive.org/web/20110122192411/http://instagram.com/",
-  "original": "http://instagram.com/",
-  "note": "",
-  "kind": "site",
-  "laterCapture": false
- },
- {
-  "year": 2011,
   "site": "bitcoin.org",
   "label": "bitcoin.org",
   "timestamp": "20110111220252",

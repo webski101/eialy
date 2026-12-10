@@ -7,7 +7,7 @@
  *   BASE=https://eialy.vercel.app npx tsx scripts/screenshots.ts
  */
 import { createRequire } from 'node:module'
-import { mkdirSync } from 'node:fs'
+import { existsSync, mkdirSync } from 'node:fs'
 
 const require = createRequire(import.meta.url)
 const { chromium } = require('playwright')
@@ -52,9 +52,13 @@ for (const s of shots) {
       await page.waitForTimeout(15_000 * attempt) // the archive rate-limits bursts
     }
   }
+  if (ok || !existsSync(s.out)) {
+    await page.screenshot({ path: s.out })
+    console.log(`wrote ${s.out}${ok ? '' : ' (archived page did not render)'}`)
+  } else {
+    console.log(`kept the existing ${s.out}: archived page did not render`)
+  }
   if (!ok) failed++
-  await page.screenshot({ path: s.out })
-  console.log(`wrote ${s.out}${ok ? '' : ' (archived page did not render)'}`)
   await page.close()
   await new Promise((r) => setTimeout(r, 3000))
 }

@@ -1,12 +1,9 @@
 # Audits every archived capture (status, size, visible text, <title>) to catch parked
 # domains and blank JS shells, and commits the report to scripts/capture-audit.tsv.
-# Re-run by editing scripts/audit-captures.ts or from the Actions tab.
+# Run it from the Actions tab.
 name: audit-captures
+# Manual only: the archive rate-limits hard, so this should not run on every push.
 on:
-  push:
-    paths:
-      - scripts/audit-captures.ts
-      - .github/workflows/audit.yml
   workflow_dispatch:
 permissions:
   contents: write

@@ -5,6 +5,11 @@
   "reason": "Parked 'Information.com' search page: the capture predates Instagram's launch on 6 October 2010. Seen in docs/screenshots/2010.png."
  },
  {
+  "site": "instagram.com",
+  "timestamp": "20110122192411",
+  "reason": "Same parked 'Information.com' page: Instagram used instagr.am at the time, and the parked page served for instagram.com is dated 19 September 2011 (docs/screenshots/2010.png, before this exclusion)."
+ },
+ {
   "site": "chat.openai.com",
   "timestamp": "20240301043028",
   "reason": "Blank JavaScript app shell: nothing renders inside the archive. Seen in docs/screenshots/2024.png."
