@@ -66,7 +66,7 @@ Each record has the form `{ year, site, label, timestamp, archiveUrl, original, 
 ```bash
 npx tsx scripts/resolve.ts          # query CDX (polite: 1 request at a time, backs off on 429)
 npx tsx scripts/resolve.ts --cache-only   # rebuild snapshots.json from scripts/.cdx-cache.json
-npx tsx scripts/audit-captures.ts > scripts/capture-audit.tsv   # check every capture for parked/empty pages
+npx tsx scripts/audit-captures.ts   # check every capture for parked/empty pages (resumable)
 ```
 
 ### `src/data/eras.json`: facts, speeds, browsers and page weights

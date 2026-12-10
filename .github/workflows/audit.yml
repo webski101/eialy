@@ -20,8 +20,11 @@ jobs:
         with:
           node-version: 22
       - run: npm ci --no-audit --no-fund
-      - run: npx tsx scripts/audit-captures.ts > scripts/capture-audit.tsv
+      # Saves each row as it goes and resumes on the next run, so a timeout loses nothing.
+      - run: npx tsx scripts/audit-captures.ts
+        timeout-minutes: 50
       - name: Commit report
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

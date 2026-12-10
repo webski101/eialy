@@ -1772,17 +1772,6 @@
  },
  {
   "year": 2010,
-  "site": "instagram.com",
-  "label": "Instagram",
-  "timestamp": "20100907211021",
-  "archiveUrl": "https://web.archive.org/web/20100907211021/http://www.instagram.com:80/",
-  "original": "http://www.instagram.com:80/",
-  "note": "",
-  "kind": "site",
-  "laterCapture": false
- },
- {
-  "year": 2010,
   "site": "bitcoin.org/bitcoin.pdf",
   "label": "Bitcoin whitepaper",
   "timestamp": "20100704213649",
@@ -3295,17 +3284,6 @@
   "timestamp": "20240101000502",
   "archiveUrl": "https://web.archive.org/web/20240101000502/https://www.tiktok.com/",
   "original": "https://www.tiktok.com/",
-  "note": "",
-  "kind": "site",
-  "laterCapture": false
- },
- {
-  "year": 2024,
-  "site": "chat.openai.com",
-  "label": "ChatGPT",
-  "timestamp": "20240301043028",
-  "archiveUrl": "https://web.archive.org/web/20240301043028/https://chat.openai.com/",
-  "original": "https://chat.openai.com/",
   "note": "",
   "kind": "site",
   "laterCapture": false

@@ -1,0 +1,12 @@
+[
+ {
+  "site": "instagram.com",
+  "timestamp": "20100907211021",
+  "reason": "Parked 'Information.com' search page: the capture predates Instagram's launch on 6 October 2010. Seen in docs/screenshots/2010.png."
+ },
+ {
+  "site": "chat.openai.com",
+  "timestamp": "20240301043028",
+  "reason": "Blank JavaScript app shell: nothing renders inside the archive. Seen in docs/screenshots/2024.png."
+ }
+]
