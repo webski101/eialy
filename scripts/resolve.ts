@@ -21,6 +21,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = resolve(ROOT, 'src/data/snapshots.json');
 /** Raw CDX answers per site, so an interrupted run resumes where it stopped (delete to re-query). */
 const CACHE = resolve(ROOT, 'scripts/.cdx-cache.json');
+const EXCLUDED = resolve(ROOT, 'scripts/excluded-captures.json');
 type CompactRow = [year: number, timestamp: string, original: string, laterCapture: 0 | 1];
 const rawCache: Record<string, Snapshot[] | CompactRow[]> = existsSync(CACHE) ? JSON.parse(readFileSync(CACHE, 'utf8')) : {};
 const cacheKey = (s: SiteSpec) => `${s.url}|${s.years[0]}-${s.years[1]}|${s.earliest ? 'e' : ''}`;
@@ -178,10 +179,18 @@ async function main() {
     const base = spec.note ?? '';
     r.note = r.laterCapture ? `${base}${base ? ' ' : ''}Earliest surviving capture (${r.timestamp.slice(0, 4)}).` : base;
   }
-  results.sort((a, b) => a.year - b.year || order.get(a.site)! - order.get(b.site)!);
+  // Captures that exist but are not the site itself (parked domain, empty JS shell, error page)
+  // are listed with a reason in scripts/excluded-captures.json, found by scripts/audit-captures.ts.
+  const excluded: { site: string; timestamp: string; reason: string }[] = existsSync(EXCLUDED)
+    ? JSON.parse(readFileSync(EXCLUDED, 'utf8'))
+    : [];
+  const drop = new Set(excluded.map((e) => `${e.site}|${e.timestamp}`));
+  const kept = results.filter((r) => !drop.has(`${r.site}|${r.timestamp}`));
+  if (kept.length < results.length) console.log(`Excluded ${results.length - kept.length} placeholder captures (see ${EXCLUDED})`);
+  kept.sort((a, b) => a.year - b.year || order.get(a.site)! - order.get(b.site)!);
   mkdirSync(dirname(OUT), { recursive: true });
-  writeFileSync(OUT, JSON.stringify(results, null, 1) + '\n');
-  console.log(`Wrote ${results.length} snapshots to ${OUT}`);
+  writeFileSync(OUT, JSON.stringify(kept, null, 1) + '\n');
+  console.log(`Wrote ${kept.length} snapshots to ${OUT}`);
 }
 
 main().catch((e) => {
