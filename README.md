@@ -59,11 +59,14 @@ https://web.archive.org/cdx/search/cdx?url=<site>&from=<y1>&to=<y2>
 - **No snapshot, no site.** A site with no capture in a given year is dropped for that year.
 - **Pre-1996 years.** The archive only began crawling in 1996, so 1991–95 pages such as CERN and NCSA Mosaic use the *earliest surviving* capture. Those are flagged `laterCapture: true`, and the UI says so ("Earliest surviving capture (1997)").
 
+- **No placeholders.** A capture can be real and still be useless, for example a parked domain before a company bought it. `scripts/audit-captures.ts` fetches every capture and records its status, size, visible text and `<title>` in [`scripts/capture-audit.tsv`](scripts/capture-audit.tsv) (it runs in CI, see `.github/workflows/audit.yml`). Captures that turn out to be parked or empty go in [`scripts/excluded-captures.json`](scripts/excluded-captures.json), each with a reason, and the resolver drops them.
+
 Each record has the form `{ year, site, label, timestamp, archiveUrl, original, note, kind, laterCapture }`.
 
 ```bash
 npx tsx scripts/resolve.ts          # query CDX (polite: 1 request at a time, backs off on 429)
 npx tsx scripts/resolve.ts --cache-only   # rebuild snapshots.json from scripts/.cdx-cache.json
+npx tsx scripts/audit-captures.ts > scripts/capture-audit.tsv   # check every capture for parked/empty pages
 ```
 
 ### `src/data/eras.json`: facts, speeds, browsers and page weights
